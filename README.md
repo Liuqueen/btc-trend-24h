@@ -1,7 +1,11 @@
 # Trend Rider 24h
 
+[![make.fun · btc-race-24h-20261130-0200](https://make.fun/badge/btc-race-24h-20261130-0200.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![rank](https://make.fun/badge/btc-race-24h-20261130-0200/Liuqueen/btc-trend-24h/rank.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+[![reward](https://make.fun/badge/btc-race-24h-20261130-0200/Liuqueen/btc-trend-24h/reward.svg)](https://make.fun/bounty/btc-race-24h-20261130-0200?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261130-0200)
+
 A BTC trading bot for make.fun's "Race a BTC trading bot live for 24 hours"
-(btc-race-24h-20261130-0200). It trades cbBTC/USDC on 1-minute bars and is
+(btc-race-24h-20261130-0200) — https://make.fun/bounty/btc-race-24h-20261130-0200. It trades cbBTC/USDC on 1-minute bars and is
 long $250 while the close sits above EMA(48) + 5 bps, flat while it sits
 below EMA(48) − 5 bps.
 
